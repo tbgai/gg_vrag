@@ -1,0 +1,13 @@
+# Isolated environment for wemm_service.py (.venv-wemm)
+# Create: python -m venv --system-site-packages .venv-wemm
+# Install: .venv-wemm/Scripts/python.exe -m pip install -r requirements-wemm.txt
+transformers==5.11.0
+sentence-transformers==5.7.0
+huggingface-hub==1.33.0
+kernels==0.6.3
+torchaudio==2.11.0
+accelerate>=1.0.0
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+requests>=2.32.0

@@ -1,0 +1,167 @@
+
+data
+test.sh
+
+**/*.pt
+**/checkpoints
+**/wget-log
+**/_build/
+**/*.ckpt
+**/outputs
+**/*.tar.gz
+**/playground
+**/wandb
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+dataset/*
+tensorflow/my_graph/*
+.idea/
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# IPython Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# dotenv
+.env
+
+# virtualenv
+venv/
+.venv/
+ENV/
+
+# Spyder project settings
+.spyderproject
+
+# Rope project settings
+.ropeproject
+
+# vscode
+.vscode
+
+# Mac
+.DS_Store
+
+# output logs
+tests/e2e/toy_examples/deepspeed/synchronous/output.txt
+
+# vim
+*.swp
+
+# ckpt
+*.lock
+
+# data
+*.parquet
+
+
+# local logs
+logs
+log
+outputs
+
+# WeMM rerank runtime cache / isolated venv
+.rerank_cache/
+.venv-wemm/
+
+# Persistent embedding / cross-encoder caches + async index job state
+search_engine/corpus/*/.vector_cache/
+search_engine/corpus/*/.ce_cache/
+search_engine/corpus/.index_jobs/
+
+# local rollback snapshots
+.snapshots/
+
+# uploaded corpus files (managed via 8016 web UI)
+search_engine/corpus/uploads/
+
+# Model weights (large binaries; download separately / keep out of git)
+/Qwen3-VL-Embedding-2B/
+/Qwen3-VL-Reranker-2B/
+/WeMM-Embedding-Omni-3B/
+/search_engine/Qwen3-VL-Embedding-2B/
+/search_engine/Qwen3-VL-Reranker-2B/
+/search_engine/WeMM-Embedding-Omni-3B/
+
+# Generated corpus trees / indices / runtime bookkeeping
+/search_engine/corpus/all/
+/search_engine/corpus/all_index/
+/search_engine/corpus/full/
+/search_engine/corpus/full_index/
+/search_engine/corpus/image_index/
+/search_engine/corpus/video_index/
+/search_engine/corpus/text_index/
+/search_engine/corpus/.upload_times.json
+/search_engine/corpus/.index_jobs/
+/vedios/
+*.log.pre-opt
+/assets/_probe_frame.jpg

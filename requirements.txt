@@ -1,0 +1,40 @@
+# VRAG / VimRAG runtime dependencies
+# Verified on Python 3.13 + CUDA 13 (torch 2.11+cu128, transformers 5.27).
+
+# Core ML
+torch>=2.9.0
+torchvision>=0.26.0
+transformers>=5.0.0
+numpy>=2.0.0
+pillow>=11.0.0
+accelerate>=1.0.0
+
+# Multimodal media (torchvision >=0.26 removed io.read_video -> use torchcodec)
+torchcodec>=1.0.0
+qwen-vl-utils>=0.0.14
+
+# Retrieval
+faiss-cpu>=1.12.0            # use faiss-gpu if you have a large GPU corpus
+sentence-transformers>=3.0.0 # bge-m3 option
+peft>=0.13.0                 # GVE LoRA weights
+
+# API / UI
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.0.0
+streamlit>=1.50.0
+requests>=2.32.0
+json5>=0.9.0
+tqdm>=4.66.0
+openai>=1.0.0                # only needed for OpenAI-compatible model endpoints
+pdf2image>=1.16.0            # corpus preparation from PDFs
+faster-whisper>=1.2.0        # audio / video speech transcription + timestamps
+modelscope>=1.40.0           # ModelScope ASR weights (domestic download, no HF needed)
+funasr>=1.4.0                # SenseVoiceSmall ASR backend with VAD timestamps
+kaldi-native-fbank>=1.24.0   # fbank feature backend for FunASR (no torchaudio needed)
+openpyxl>=3.1.0              # xlsx table chunking
+python-multipart>=0.0.20     # media upload multipart support
+
+# Optional (not needed for the local retrieval demo):
+# vllm>=0.10.0               # local VRAG/Qwen2.5-VL agent
+# decord>=0.6.0              # alternate video backend
